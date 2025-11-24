@@ -71,11 +71,11 @@ Python Standard Libraries:
 4. Run the Python File
    - Make sure your main file (with the code) is saved as something like:
      
-     hostel_system.py
+     hostel_System.py
      
    - In terminal, run:
      ```bash
-     python hostel_system.py
+     python hostel_System.py
      ```
 
 5. Use the Menu
